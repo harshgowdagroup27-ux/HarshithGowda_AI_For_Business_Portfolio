@@ -43,7 +43,7 @@ With my engineering background, I see opportunities to apply these skills to equ
 
 ## Generative AI Usage Statement
 
-I used ChatGPT as a learning and troubleshooting resource throughout these projects. It helped me understand machine learning concepts, interpret Python errors, review code, and improve the clarity of my technical explanations. I also used it for guidance when developing visualizations, organizing project documentation, and checking assignment requirements. I executed the code in Google Colab, reviewed the outputs, and worked through errors as part of the learning process. Using AI as a supporting tool helped me understand the concepts while developing my Python and machine learning skills.
+I used ChatGPT as a learning and troubleshooting resource throughout these projects. It helped me understand machine learning concepts, interpret Python errors, review code, and improve the clarity of my technical explanations. I executed the code in Google Colab, reviewed the outputs, and worked through errors as part of the learning process. Using AI as a supporting tool helped me understand the concepts while developing my Python and machine learning skills.
 
 ## Link to the Project Notebooks
 
